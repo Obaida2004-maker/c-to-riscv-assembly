@@ -1,5 +1,5 @@
 /*
-uint64_t pgcd(uint64_t a, uint64_t b)
+uint64_t pgcd2(uint64_t a, uint64_t b)
 {
     while (a != b) {
         if (a < b) {
@@ -13,17 +13,17 @@ uint64_t pgcd(uint64_t a, uint64_t b)
 
 */
     .text
-    .globl pgcd
-    /* uint64_t pgcd(uint64_t a, uint64_t b) */
+    .globl pgcd2
+    /* uint64_t pgcd2(uint64_t a, uint64_t b) */
 /* DEBUT DU CONTEXTE
   Fonction :
-    pgcd : feuille   # => pas besoin de réserver d'espace dans la pile
+    pgcd2 : feuille   # => pas besoin de réserver d'espace dans la pile
   Contexte :
     a  : registre a0
     b  : registre a1
 FIN DU CONTEXTE */
-pgcd:
-pgcd_fin_prologue:
+pgcd2:
+pgcd2_fin_prologue:
     /* while (a != b) {  */
 while:
     beq  a0, a1, fin /* Saut à fin si a==b */
@@ -47,5 +47,5 @@ fin:
        Nos calculs mettant à jour a0, ce registre contient bien la valeur du pgcd.
        Par convention encore, l'adresse de retour dans la fonction appelante est
        stockée dans le registre ra (x1) */
-pgcd_debut_epilogue:
+pgcd2_debut_epilogue:
     ret

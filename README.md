@@ -22,7 +22,7 @@ Niveau 3 :
 ## fonctions
 
 Niveau 1 : 
-[![pgcd status](https://CEP_deploy.pages.ensimag.fr/ILM_TP_G4_2025_2026/eval/eljouaio_eval/pgcd.svg)](https://CEP_deploy.pages.ensimag.fr/ILM_TP_G4_2025_2026/eval/eljouaio_eval/pgcd.log)
+[![pgcd2 status](https://CEP_deploy.pages.ensimag.fr/ILM_TP_G4_2025_2026/eval/eljouaio_eval/pgcd2.svg)](https://CEP_deploy.pages.ensimag.fr/ILM_TP_G4_2025_2026/eval/eljouaio_eval/pgcd2.log)
 [![age status](https://CEP_deploy.pages.ensimag.fr/ILM_TP_G4_2025_2026/eval/eljouaio_eval/age.svg)](https://CEP_deploy.pages.ensimag.fr/ILM_TP_G4_2025_2026/eval/eljouaio_eval/age.log)
 [![hello status](https://CEP_deploy.pages.ensimag.fr/ILM_TP_G4_2025_2026/eval/eljouaio_eval/hello.svg)](https://CEP_deploy.pages.ensimag.fr/ILM_TP_G4_2025_2026/eval/eljouaio_eval/hello.log)
 [![affine status](https://CEP_deploy.pages.ensimag.fr/ILM_TP_G4_2025_2026/eval/eljouaio_eval/affine.svg)](https://CEP_deploy.pages.ensimag.fr/ILM_TP_G4_2025_2026/eval/eljouaio_eval/affine.log)

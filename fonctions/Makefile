@@ -1,11 +1,11 @@
-BADGES_TARGET = niv1__pgcd niv1__age niv1__hello niv1__affine niv1__fact niv3__fibo niv3__fact_papl niv2__val_binaire
+BADGES_TARGET = niv1__pgcd2 niv1__age niv1__hello niv1__affine niv1__fact niv3__fibo niv3__fact_papl niv2__val_binaire
 BINS = pgcd fact fact_papl age hello affine fibo val_binaire mult
 CONTEXTS := ${BINS:=.ctxt}
 
 COMMON := ../common
 include $(COMMON)/rules.mk
 
-pgcd: pgcd.o fct_pgcd.o
+pgcd2: pgcd2.o fct_pgcd2.o
 
 fact: fact.o fct_fact.o fct_mult.o
 
