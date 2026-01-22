@@ -18,6 +18,7 @@ Fonction :
  sommeMem : feuille 
 Contexte :
  i:registre t0
+ res:memoire
 FIN DU CONTEXTE */
 entry:
 sommeMem:
