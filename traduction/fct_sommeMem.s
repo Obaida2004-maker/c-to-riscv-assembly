@@ -34,9 +34,9 @@ sommeMem_fin_prologue:
 for:
  bgt t0, t2, fin_for
 
- sd t1, (t5)
- add t1, t1, t0
  ld t1, (t5)
+ add t1, t1, t0
+ sd t1, (t5)
 
  addi t0, t0, 1
  j for
