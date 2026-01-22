@@ -22,10 +22,10 @@ FIN DU CONTEXTE */
 entry:
 sommeMem:
 sommeMem_fin_prologue:
-/* uint64_t res = 0;*/
- li t3,0
+/* uint64_t res;*/
+ la t5,res
  li t1,0
- sd t1,res,t3
+ sd t1,(t5)
 /* i = 1;*/
  li t0,1
  li t2,10
@@ -33,14 +33,14 @@ sommeMem_fin_prologue:
 for:
  bgt t0, t2, fin_for
 
- ld t1, res
+ sd t1, (t5)
  add t1, t1, t0
- sd t1, res,t3
+ ld t1, (t5)
 
  addi t0, t0, 1
  j for
 fin_for:
- mv a0,t1
+ 
 sommeMem_debut_epilogue:
  /* éteindre la machine virtuelle QEMU. */
 eteindre_qemu:
