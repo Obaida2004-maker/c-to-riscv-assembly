@@ -26,7 +26,7 @@ ld t2,(t1)
 la t3,y
 ld t4,(t3)
 
-mul t5,t2,t3
+mul t5,t2,t4
 
 mv a0,t5
 
