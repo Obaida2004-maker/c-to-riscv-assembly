@@ -33,18 +33,20 @@ li t1,0
 
 li t0,1
 
-li t4,5
-la t2,x
-sd t4,(t2)
 
-li t5,16
+la t2,x
+ld t4,(t2)
+
+
+
 la t3,y
-sd t5,(t3)
+ld t5,(t3)
 
 while:
 
 
 beqz t5,fin_while
+
 
 andi t6,t5,1
 
