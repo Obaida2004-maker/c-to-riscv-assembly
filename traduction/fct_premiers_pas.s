@@ -85,10 +85,15 @@ LLf:
 premiers_pas:
 premiers_pas_fin_prologue:
     mv   t0, zero
-/*  ===> Premier extrait à traduire : boucle while */
+/*  ===> Premier extrait Ã  traduire : boucle while */
 /*  while(i < taille - 1) { */
 premiere_traduction:
     /* ===> DEBUT DU CORPS DE LA BOUCLE WHILE */
+	mv t3,a0
+	li t4,1
+	sub t3,t3,t4
+while:
+	bge t0,t3,fin_while 
     slli t2, t0, 2
     add  t2, a0, t2
     lw   t3, 0(t2)
@@ -105,16 +110,21 @@ premiere_traduction:
     slli  t2, t0, 2
     add  t2, a0, t2
     sw   t1, 4(t2)
-/*  ===> Deuxième extrait à traduire : test */
+/*  ===> DeuxiÃ¨me extrait Ã  traduire : test */
 /*      if (i > 0) { */
 /*          i = i - 1; */
 /*      } */
+	blez t0,fin_if
+	sub t0,t0,t4
+fin_if:
 deuxieme_traduction:
     j    ifefi
 fie:
     addi t0, t0, 1
 ifefi:
     /* ===> FIN DU CORPS DE LA BOUCLE WHILE */
+	j while
+fin_while:
 premiers_pas_debut_epilogue:
     ret
 	.section	.rodata
