@@ -23,8 +23,8 @@ la t1,x
 ld t2,(t1)
 
 
-la t2,y
-ld t3,(t1)
+la t3,y
+ld t4,(t3)
 
 mul t5,t2,t3
 
