@@ -63,4 +63,4 @@ eteindre_qemu:
   La variable globale res8 étant définie dans ce fichier, il est nécessaire de
   la définir dans la section .data du programme assembleur.
 */
-res8: .byte 48
+res8: .byte 42
