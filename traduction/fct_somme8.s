@@ -30,6 +30,9 @@ somme8_fin_prologue:
 la t1,res8
 ld t2,(t1)
 
+li t2,0
+sd t2,(t1)
+
 li t0,1
 
 li t3,30
