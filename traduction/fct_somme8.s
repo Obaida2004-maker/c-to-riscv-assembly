@@ -17,14 +17,37 @@ uint8_t somme8(void)
     .globl somme8, entry
 /* DEBUT DU CONTEXTE
 Fonction :
-    nom_de_fonction : feuille ou non feuille
+    somme8 : feuille
 Contexte :
-    À compléter
+    res8:memoire
+    i: registre t0
+
 FIN DU CONTEXTE */
 entry:
 somme8:
 somme8_fin_prologue:
-/* A compléter */
+
+la t1,res8
+ld t2,(t1)
+
+li t0,1
+
+li t3,30
+
+for:
+bgt t0,t3,fin_for
+
+add t2,t2,t0
+sd t2,(t1)
+
+addi t0, t0,1 ; # t0 = t1 + imm
+
+j for
+
+fin_for:
+mv a0,t2
+
+
 somme8_debut_epilogue:
     /* éteindre la machine virtuelle QEMU. */
 eteindre_qemu:
@@ -40,3 +63,4 @@ eteindre_qemu:
   La variable globale res8 étant définie dans ce fichier, il est nécessaire de
   la définir dans la section .data du programme assembleur.
 */
+res8: .byte 48
