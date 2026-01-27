@@ -20,11 +20,16 @@ DEBUT DU CONTEXTE
 FIN DU CONTEXTE */
 hello:
 addi sp,sp,-8
+
 sd ra,0(sp)
+
 hello_fin_prologue:
+
 jal affiche_HelloWorld
-ld ra,0(sp)
+
+
 
 hello_debut_epilogue:
+ld ra,0(sp)
     addi sp,sp,8
     ret
