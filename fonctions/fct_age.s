@@ -18,7 +18,22 @@ Contexte : # contexte imposé
     age              : pile *(sp+0)  # de type uint64_t
 FIN DU CONTEXTE */
 age:
-/* A compléter */
+addi sp,sp,-8
+
+sd zero,0(sp)
+
+ld t0,0(sp)
+
+addi t0,t0,2000
+
+sub t0,t0,a0
+
+sd t0,0(sp)
+
+ld a0,0(sp)
+
+
 age_fin_prologue:
 age_debut_epilogue:
+    addi sp,sp,8
     ret
