@@ -19,7 +19,12 @@ DEBUT DU CONTEXTE
     ra  : pile *(sp+0)
 FIN DU CONTEXTE */
 hello:
-/* A compléter */
+addi sp,sp,-8
+sd ra,0(sp)
 hello_fin_prologue:
+jal affiche_HelloWorld
+ld ra,0(sp)
+
 hello_debut_epilogue:
+    addi sp,sp,8
     ret
