@@ -20,6 +20,10 @@ FIN DU CONTEXTE */
 age:
 addi sp,sp,-8
 
+
+
+
+age_fin_prologue:
 sd zero,0(sp)
 
 ld t0,0(sp)
@@ -31,9 +35,6 @@ sub t0,t0,a0
 sd t0,0(sp)
 
 ld a0,0(sp)
-
-
-age_fin_prologue:
 age_debut_epilogue:
     addi sp,sp,8
     ret
