@@ -12,10 +12,10 @@ uint64_t affine(uint64_t a, uint64_t b, uint64_t x)
 Fonction :
     affine:non feuille
 Contexte :
-    x:registre a0
-    a:registre a1
-    b:registre a2
-    ra: pile *(sp+0)
+    a:pile *(sp+0)
+    b:pile *(sp+8)
+    x:pile *(sp+16)
+    ra: pile *(sp+24)
 
    
 FIN DU CONTEXTE */
@@ -29,11 +29,14 @@ sd a2,16(sp)
 
 
 affine_fin_prologue:
+ld a0,16(sp)
+ld a1,0(sp)
 jal mult
 
 li t0,0
 add t0,t0,a0
-add t0,t0,a2
+ld t1,8(sp)
+add t0,t0,t1
 
 mv a0,t0
 
