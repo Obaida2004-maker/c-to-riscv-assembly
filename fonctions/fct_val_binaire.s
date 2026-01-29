@@ -21,36 +21,29 @@ uint16_t val_binaire(uint8_t b15, uint8_t b14, uint8_t b13, uint8_t b12,
 Fonction :
     val_binaire : feuille 
 Contexte :
-    b15 : registre a0 ; pile *(sp+0)
-    b14 : registre a1 ; pile *(sp+8)
-    b13 : registre a2 ; pile *(sp+16)
-    b12 : registre a3 ; pile *(sp+24)
-    b11 : registre a4 ; pile *(sp+32)
-    b10 : registre a5 ; pile *(sp+40)
-    b9 : registre a6 ; pile *(sp+48)
-    b8 : registre a7 ; pile *(sp+56)
-    b7 : pile *(sp+64)
-    b6 : pile *(sp+72)
-    b5 : pile *(sp+80)
-    b4 : pile *(sp+88)
-    b3 : pile *(sp+96)
-    b2 : pile *(sp+104)
-    b1 : pile *(sp+112)
-    b0 : pile *(sp+120)
+    b15 : registre a0  
+    b14 : registre a1  
+    b13 : registre a2  
+    b12 : registre a3  
+    b11 : registre a4  
+    b10 : registre a5 
+    b9 : registre a6 
+    b8 : registre a7 
+    b7 : pile *(sp+0)
+    b6 : pile *(sp+8)
+    b5 : pile *(sp+16)
+    b4 : pile *(sp+24)
+    b3 : pile *(sp+32)
+    b2 : pile *(sp+40)
+    b1 : pile *(sp+48)
+    b0 : pile *(sp+56)
 
 
 
 FIN DU CONTEXTE */
 val_binaire:
-    addi sp,sp,-128
-    sd a0,0(sp)
-    sd a1,8(sp)
-    sd a2,16(sp)
-    sd a3,24(sp)
-    sd a4,32(sp)
-    sd a5,40(sp)
-    sd a6,48(sp)
-    sd a7,56(sp)
+    addi sp,sp,-64
+   
 val_binaire_fin_prologue:
 
     slli t0,a0,15
@@ -77,19 +70,19 @@ val_binaire_fin_prologue:
 
     or t0,t0,t1
 
-    ld t6,64(sp)
+    ld t6,0(sp)
     slli t1,t6,7
 
-    ld t6,72(sp)
+    ld t6,8(sp)
     slli t2,t6,6
 
-    ld t6,80(sp)
+    ld t6,16(sp)
     slli t3,t6,5
 
-    ld t6,88(sp)
+    ld t6,24(sp)
     slli t4,t6,4
 
-    ld t6,96(sp)
+    ld t6,32(sp)
     slli t5,t6,3
 
     or t0,t0,t1
@@ -98,16 +91,16 @@ val_binaire_fin_prologue:
     or t0,t0,t4
     or t0,t0,t5
 
-    ld t6,104(sp)
+    ld t6,40(sp)
     slli t1,t6,2
 
-    ld t6,112(sp)
+    ld t6,48(sp)
     slli t2,t6,1
 
     or t0,t0,t1
     or t0,t0,t2
 
-    ld t6,120(sp)
+    ld t6,56(sp)
     or t0,t0,t6
 
     mv a0,t0
@@ -124,5 +117,5 @@ val_binaire_fin_prologue:
 
 
 val_binaire_debut_epilogue:
-    addi sp,sp,128
+    addi sp,sp,64
     ret
