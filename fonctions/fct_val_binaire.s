@@ -42,7 +42,7 @@ Contexte :
 
 FIN DU CONTEXTE */
 val_binaire:
-    addi sp,sp,-64
+    
    
 val_binaire_fin_prologue:
 
@@ -117,5 +117,5 @@ val_binaire_fin_prologue:
 
 
 val_binaire_debut_epilogue:
-    addi sp,sp,64
+    
     ret
