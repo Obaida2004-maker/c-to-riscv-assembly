@@ -21,7 +21,7 @@ Fonction :
 Contexte :
     n : registre a0 ; pile *(sp+0)
     ra : pile *(sp+24)
-    tmp : pile *(sp+8) ; pile *(sp+16)
+    tmp : pile *(sp+8) / *(sp+16)
 FIN DU CONTEXTE */
 fact_papl:
     addi sp,sp,-32
