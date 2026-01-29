@@ -17,11 +17,42 @@ uint64_t fibo(uint64_t n);
     .globl fibo
 /* DEBUT DU CONTEXTE
 Fonction :
-    nom_de_fonction : feuille ou non feuille
+    fibo : non feuille
 Contexte :
-    À compléter
+    ra : pile *(sp+16)
+    n : pile *(sp+0) ; registre a0
+    fibo_temp : pile *(sp+8)
 FIN DU CONTEXTE */
 fibo:
+    addi sp,sp,-24
+    sd ra,16(sp)
+    sd a0,0(sp)
 fibo_fin_prologue:
+li t1,1
+if:
+    bnez a0,elif
+    li a0,0
+    j fibo_debut_epilogue
+elif:
+    bne  a0, t1,else  
+    li a0,1
+    j fibo_debut_epilogue
+
+else:
+    addi a0,a0,-1
+    jal fibo
+    mv t0,a0
+    sd t0,8(sp)
+    ld a0,0(sp)
+    addi a0,a0,-2
+    jal fibo
+    ld t0,8(sp)
+    add a0,a0,t0
+
+
+
+    
 fibo_debut_epilogue:
+    ld ra,16(sp)
+    addi sp,sp,24
     ret
