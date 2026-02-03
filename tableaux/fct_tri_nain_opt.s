@@ -32,9 +32,9 @@ Contexte :
     i : registre t0
     tmp : registre t1
     &tab[i] : registre t3
-    tab[i] : regitre t4
+    tab[i] : registre t4
     tab[i+1] : registre t5
-    &tab[i+1] : regitre t6
+    
 FIN DU CONTEXTE */
 tri_nain_opt: 
 tri_nain_opt_fin_prologue:
@@ -67,7 +67,7 @@ while:
     sd t1,0(t6)
 
 
-    ble t0,zero,while
+    blez t0,while
     addi t0,t0,-1
     j while
 
