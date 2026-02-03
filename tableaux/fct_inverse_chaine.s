@@ -26,5 +26,22 @@ Contexte :
 FIN DU CONTEXTE */
 inverse_chaine:
 inverse_chaine_fin_prologue:
+mv t1,a1
+addi t1,t1,-1
+mv t4,a0
+
+while:
+    ble t1,zero,fin 
+    lbu t0,0(t4)
+
+    add t5,a0,t1
+    lbu t6,0(t5)
+
+    sb t6,0(t4)
+    sb t0,0(t5)
+    addi t1,t1,-2
+    addi t4,t4,1
+    j while
+fin: 
 inverse_chaine_debut_epilogue:
     ret

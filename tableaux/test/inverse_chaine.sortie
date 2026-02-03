@@ -1,0 +1,21 @@
+Chaine : "Ensimag"
+Chaine inversee : "gmsinaE"
+
+Chaine : ""
+Chaine inversee : ""
+
+Chaine : "a"
+Chaine inversee : "a"
+
+Chaine : "ab"
+Chaine inversee : "ba"
+
+Chaine : "abc"
+Chaine inversee : "cba"
+
+Chaine : "abcd"
+Chaine inversee : "dbca"
+
+Chaine : "abcde"
+Chaine inversee : "ecbda"
+
