@@ -25,7 +25,7 @@ void tri_nain(int64_t tab[], uint64_t taille)
    des variables temporaires.  */
 /* DEBUT DU CONTEXTE
 Fonction :
-    tri_nain : feuille 
+    tri_nain_opt : feuille 
 Contexte :
     tab : registre a0
     taille : registre a1
