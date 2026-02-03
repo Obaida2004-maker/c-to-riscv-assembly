@@ -34,7 +34,7 @@ while:
     ble t1,zero,fin 
     lbu t0,0(t4)
 
-    add t5,a0,t1
+    add t5,t4,t1
     lbu t6,0(t5)
 
     sb t6,0(t4)

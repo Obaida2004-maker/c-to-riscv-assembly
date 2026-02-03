@@ -1,5 +1,5 @@
 Chaine : "Ensimag"
-Chaine inversee : "gmsinaE"
+Chaine inversee : "gamisnE"
 
 Chaine : ""
 Chaine inversee : ""
@@ -14,8 +14,8 @@ Chaine : "abc"
 Chaine inversee : "cba"
 
 Chaine : "abcd"
-Chaine inversee : "dbca"
+Chaine inversee : "dcba"
 
 Chaine : "abcde"
-Chaine inversee : "ecbda"
+Chaine inversee : "edcba"
 
