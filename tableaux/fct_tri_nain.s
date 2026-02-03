@@ -22,7 +22,7 @@ void tri_nain(int64_t tab[], uint64_t taille)
     .globl tri_nain
 /* DEBUT DU CONTEXTE
 Fonction :
-    tri_nain :  non feuille 
+    tri_nain : feuille 
 Contexte :
     tab : registre a0
     taille : registre a1
@@ -49,12 +49,21 @@ while:
     ble t4,t5,else
 
     
+    slli t3,t0,3
+    add t3,a0,t3
 
+    ld t4,0(t3)
     mv t1,t4
+
 
     slli t3,t0,3
     add t3,a0,t3
 
+
+    addi t5,t0,1
+    slli t6,t5,3
+    add t6,a0,t6
+    ld t5,0(t6)
     sd t5,0(t3)
 
     addi t5,t0,1
