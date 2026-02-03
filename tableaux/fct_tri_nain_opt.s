@@ -32,8 +32,8 @@ Contexte :
     i : registre t0
     tmp : registre t1
     &tab[i] : registre t3
-    tab[i] : registre t4
-    &tab[i+1] : registre t6 
+    tab[i] : memoire ; registre t4
+    &tab[i+1] : memoire ; registre t6 
     tab[i+1] : registre t5 
     
     
