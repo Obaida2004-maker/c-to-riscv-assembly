@@ -31,8 +31,12 @@ Contexte :
     taille : registre a1
     i : registre t0
     tmp : registre t1
+    &tab[i] : registre t3
+    tab[i] : regitre t4
+    tab[i+1] : registre t5
+    &tab[i+1] : regitre t6
 FIN DU CONTEXTE */
-tri_nain_opt:
+tri_nain_opt: 
 tri_nain_opt_fin_prologue:
     li t0,0
     addi t2,a1,-1
@@ -55,14 +59,10 @@ while:
 
     mv t1,t4
 
-    slli t3,t0,3
-    add t3,a0,t3
+    
 
     sd t5,0(t3)
-
-    addi t5,t0,1
-    slli t6,t5,3
-    add t6,a0,t6
+    
 
     sd t1,0(t6)
 
