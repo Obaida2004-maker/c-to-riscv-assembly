@@ -43,6 +43,67 @@ Contexte :
   fictif1.val   : pile *(sp+0)   # champ de type (int64_t)
 FIN DU CONTEXTE */
 decoupe_liste:
+    addi sp,sp,-32
+    sd zero,8(sp)
+    sd zero,24(sp)
+
+      
+    
+
 decoupe_liste_fin_prologue:
+    
+    addi t0,sp,0
+    sd t0,0(a1)
+    addi t0,sp,16
+    sd t0,0(a2)
+
+while:
+    li t2,1
+    beqz a0,fin
+    ld t0,0(a0)
+    andi t1,t0,1
+    
+    bne t1,t2,else
+    ld t3,0(a1)
+    sd a0,8(t3)
+    
+
+    sd a0,0(a1)
+    j  ff 
+
+else:
+
+    ld t3,0(a2)
+    sd a0,8(t3)
+    
+
+    sd a0,0(a2)
+
+    
+ff:
+    ld t5,8(a0)
+    mv a0,t5
+    j  while  # jump to  while
+    
+
+
+fin:
+    li t2,0
+    ld t3,0(a1)
+    sd t2,8(t3)
+    ld t3,0(a2)
+    sd t2,8(t3)
+    ld t2,8(sp)
+    sd t2,0(a1)
+    ld t2,24(sp)
+    sd t2,0(a2)
+
+    
+
+
+
+
+
 decoupe_liste_debut_epilogue:
+    addi sp,sp,32
     ret
