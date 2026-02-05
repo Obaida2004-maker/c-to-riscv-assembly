@@ -17,11 +17,25 @@ void inverse_liste(struct cellule_t **l)
 /* void inverse_liste(struct cellule_t **l) */
 /* DEBUT DU CONTEXTE
 Fonction :
-    nom_de_fonction : feuille ou non feuille
+    inverse_liste : feuille 
 Contexte :
-    À compléter
+    l : registre a0
+    res : registre t0
+    suiv : registre t1
 FIN DU CONTEXTE */
 inverse_liste:
 inverse_liste_fin_prologue:
+    li t0,0
+
+while:
+    ld t3,0(a0)
+    beqz t3,fin
+    ld t1,8(t3)
+    sd t0,8(t3)
+    ld t0,0(a0)
+    sd t1,0(a0)
+    j while
+fin:
+sd t1,0(a0)
 inverse_liste_debut_epilogue:
     ret
