@@ -32,10 +32,10 @@ while:
     beqz t3,fin
     ld t1,8(t3)
     sd t0,8(t3)
-    mv t0,t3
+    sd t0,0(a0)
     sd t1,0(a0)
     j while
 fin:
-sd t1,0(a0)
+sd t0,0(a0)
 inverse_liste_debut_epilogue:
     ret
