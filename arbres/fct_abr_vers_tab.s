@@ -22,6 +22,7 @@ Contexte :
     abr : registre a0 ; pile *(sp+0)
     fd : pile *(sp+8)
     ra : pile *(sp+16)
+    ptr : memoire
 
 FIN DU CONTEXTE */
 abr_vers_tab:
