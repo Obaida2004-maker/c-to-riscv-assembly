@@ -17,17 +17,19 @@ bool palin(const char *ch)
     /* bool palin(char *ch) */
 /* DEBUT DU CONTEXTE
 Fonction :
-    palin : feuille 
+    palin : non feuille 
 Contexte :
     ch : registre a0 ; pile *(sp+0)
-    inf : registre t0 ; pile *(sp+8)
+    inf : pile *(sp+8)
+    sup : pile *(sp+16)
     ra : pile *(sp+24)
-    sup : registre t1 ; pile *(sp+16)
+    
 FIN DU CONTEXTE */
 palin:
  addi sp,sp,-32
  sd ra,24(sp)
  sd a0,0(sp)
+ 
  
 
  
