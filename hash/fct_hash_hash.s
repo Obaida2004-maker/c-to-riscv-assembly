@@ -38,7 +38,7 @@ while:
     beqz t1,fin 
     slli t2,t0,5
     add t2,t2,t0
-    xor t0,t0,t1
+    xor t0,t2,t1
     j while
 fin:
     mv a0,t0
