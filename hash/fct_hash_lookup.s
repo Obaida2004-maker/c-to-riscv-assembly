@@ -15,11 +15,10 @@ entry_t *hash_lookup(htable_t *h, const char *key)
 Fonction :
     hash_lookup :  non feuille
 Contexte :
-    ra : pile *(sp+32)
+   
     h : registre a0 ; pile *(sp+0)
     key : registre a1 ; pile *(sp+8)
-    index : registre t0 ; pile *(sp+16)
-    e : registre t1 ; pile *(sp+24)
+    
 FIN DU CONTEXTE */
 
     .globl hash_lookup
