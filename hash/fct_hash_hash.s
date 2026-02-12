@@ -21,8 +21,7 @@ Fonction :
     hash_hash : feuille 
 Contexte :
     key : registre a0
-    hash : registre t0
-    c : registre t1
+    
 FIN DU CONTEXTE */
 
     .text
@@ -38,7 +37,7 @@ while:
     add a0,a0,1
     beqz t1,fin 
     slli t2,t0,5
-    addi t2,t2,5
+    add t2,t2,t0
     xor t0,t0,t1
     j while
 fin:
