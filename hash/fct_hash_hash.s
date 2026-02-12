@@ -29,11 +29,11 @@ FIN DU CONTEXTE */
     .type  hash_hash, @function
 hash_hash:
 hash_hash_fin_prologue:
-    li t1,5381
+    li t0,5381
     lbu t1,0(a0)
 
 while: 
-    lbu t1,0(a0) #55
+    lbu t1,0(a0) 
     add a0,a0,1
     beqz t1,fin 
     slli t2,t0,5
