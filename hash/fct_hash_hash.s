@@ -33,7 +33,7 @@ hash_hash_fin_prologue:
     lbu t1,0(a0)
 
 while: 
-    lbu t1,0(a0)
+    lbu t1,0(a0) #55
     add a0,a0,1
     beqz t1,fin 
     slli t2,t0,5
