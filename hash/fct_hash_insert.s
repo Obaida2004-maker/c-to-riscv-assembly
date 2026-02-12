@@ -12,7 +12,7 @@ void hash_insert(htable_t *h, char *key, void *data)
 
 /* DEBUT DU CONTEXTE
 Fonction :
-    hash_inset : non feuille
+    hash_insert : non feuille
 Contexte :
     
     h : registre a0 ; pile *(sp+0)
